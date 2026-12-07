@@ -1,0 +1,79 @@
+{
+  "revision": "0.1.0",
+  "profiles": {
+    "core": {
+      "extends": []
+    },
+    "software": {
+      "extends": [
+        "core"
+      ]
+    },
+    "web.frontend": {
+      "extends": [
+        "software"
+      ]
+    },
+    "web.dashboard": {
+      "extends": [
+        "web.frontend"
+      ]
+    },
+    "software.backend": {
+      "extends": [
+        "software"
+      ]
+    },
+    "software.mobile": {
+      "extends": [
+        "software"
+      ]
+    },
+    "software.library": {
+      "extends": [
+        "software"
+      ]
+    },
+    "software.cli": {
+      "extends": [
+        "software"
+      ]
+    },
+    "data.dataset": {
+      "extends": [
+        "core"
+      ]
+    },
+    "data.ml": {
+      "extends": [
+        "data.dataset",
+        "software"
+      ]
+    },
+    "data.research": {
+      "extends": [
+        "core"
+      ]
+    },
+    "content.writing": {
+      "extends": [
+        "core"
+      ]
+    },
+    "content.document": {
+      "extends": [
+        "content.writing"
+      ]
+    },
+    "design.visual": {
+      "extends": [
+        "core"
+      ]
+    },
+    "education": {
+      "extends": [
+        "core"
+      ]
+    }
+  }
+}
