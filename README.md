@@ -20,3 +20,5 @@ Experimental specification. No automated resolver, validator, certification or b
 
 ## Research foundations
 See [Research landscape and proposed improvements](research/LANDSCAPE.md) for ten priority papers with DOI or stable identifiers, practitioner projects, evidence limitations and proposed amendments. NoSlop separates correctness from meaningful diversity and does not treat stylistic patterns as proof of AI authorship. Research review is preliminary; proposed amendments are not yet normative.
+
+- [Deeper research synthesis](research/DEEP_REVIEW.md): eleven additional references, controlled exploration strategies, external verification, code quality, cultural context and falsifiable evaluation design.
