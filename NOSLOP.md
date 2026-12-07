@@ -13,3 +13,6 @@ Standardize quality, not creativity.
 5. Verify with actual tests, sources, rendered inspection or human review. Self-review is advisory; unknown is not pass.
 6. Repair evidenced defects minimally, check regressions, disclose remaining limitations. Stop at the agreed budget.
 Read SPECIFICATION.md and applicable rules for conformance; ENGINE.md for optional executable tooling. Do not impose universal aesthetic bans or creative output templates. Keep public branding version-free.
+
+## Full domain skills
+For new or substantially redesigned websites, read and apply the entire [web skill](skills/web/SKILL.md), alongside the specification and resolved web.frontend, design.visual and content.writing rules. Do not substitute a condensed prompt. Record which steps actually ran and disclose missing capabilities. For other domains use applicable profiles; do not apply web-specific guidance indiscriminately.
