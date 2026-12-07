@@ -1,0 +1,2 @@
+# Agent instructions
+Read NOSLOP.md and SPECIFICATION.md first. Load only relevant profiles and rules. Use primary research, verify bibliographic metadata, distinguish evidence from hypotheses. Keep standard independent of any model/vendor. Do not claim compliance or completed tests without evidence. No speculative scaffolding, duplicated rulebooks, or universal aesthetic bans. Update changelog and rule revisions when normative requirements change. Preserve internal versions; avoid version labels in public branding. Do not alter other repositories.
