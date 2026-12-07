@@ -17,3 +17,6 @@ Select profiles relevant to your project in NOSLOP.md and instruct agents throug
 
 ## Status
 Experimental specification. No automated resolver, validator, certification or benchmark results yet. Research citations require independent revalidation. Contributions should distinguish evidence from hypotheses and avoid universal aesthetic prescriptions.
+
+## Research foundations
+See [Research landscape and proposed improvements](research/LANDSCAPE.md) for ten priority papers with DOI or stable identifiers, practitioner projects, evidence limitations and proposed amendments. NoSlop separates correctness from meaningful diversity and does not treat stylistic patterns as proof of AI authorship. Research review is preliminary; proposed amendments are not yet normative.
