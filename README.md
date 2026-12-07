@@ -16,9 +16,12 @@ Standardize quality, not appearance. NoSlop combines universal requirements, com
 Select profiles relevant to your project in NOSLOP.md and instruct agents through AGENTS.md to consult the specification and applicable rules. Explore contrasting feasible approaches for meaningful choices; select by task fit and evidence. Never randomize correctness or safety requirements.
 
 ## Status
-Experimental specification. No automated resolver, validator, certification or benchmark results yet. Research citations require independent revalidation. Contributions should distinguish evidence from hypotheses and avoid universal aesthetic prescriptions.
+Experimental specification. A dependency-free Python reference engine resolves profiles, plans exploration and gates supplied evidence. No certification or cross-model benchmark results yet. Research citations require independent revalidation. Contributions should distinguish evidence from hypotheses and avoid universal aesthetic prescriptions.
 
 ## Research foundations
-See [Research landscape and proposed improvements](research/LANDSCAPE.md) for ten priority papers with DOI or stable identifiers, practitioner projects, evidence limitations and proposed amendments. NoSlop separates correctness from meaningful diversity and does not treat stylistic patterns as proof of AI authorship. Research review is preliminary; proposed amendments are not yet normative.
+See [Research landscape and proposed improvements](research/LANDSCAPE.md) for ten priority papers with DOI or stable identifiers, practitioner projects, evidence limitations and proposed amendments. NoSlop separates correctness from meaningful diversity and does not treat stylistic patterns as proof of AI authorship. Research review is preliminary; selected amendments are incorporated in the specification.
 
 - [Deeper research synthesis](research/DEEP_REVIEW.md): eleven additional references, controlled exploration strategies, external verification, code quality, cultural context and falsifiable evaluation design.
+
+## Reference engine
+See [ENGINE.md](ENGINE.md). Try `python noslop.py plan examples/plan.json` and `python -m unittest discover -s tests -v`. Model generation and independent evidence collection remain caller responsibilities.
