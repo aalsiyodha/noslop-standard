@@ -1,0 +1,181 @@
+{
+  "revision": "0.1.0",
+  "rules": [
+    {
+      "id": "NS-CORE-001",
+      "revision": 1,
+      "profile": "core",
+      "level": "MUST",
+      "requirement": "Do not fabricate facts, capabilities or verification results.",
+      "verification": "source or test evidence"
+    },
+    {
+      "id": "NS-CORE-002",
+      "revision": 1,
+      "profile": "core",
+      "level": "MUST",
+      "requirement": "Meet explicit requirements or disclose omissions.",
+      "verification": "requirements review"
+    },
+    {
+      "id": "NS-CORE-003",
+      "revision": 1,
+      "profile": "core",
+      "level": "SHOULD",
+      "requirement": "Avoid unnecessary complexity and preserve relevant conventions.",
+      "verification": "contextual review"
+    },
+    {
+      "id": "NS-CORE-004",
+      "revision": 1,
+      "profile": "core",
+      "level": "SHOULD",
+      "requirement": "Explore meaningfully different feasible approaches for consequential flexible decisions; select by fit.",
+      "verification": "decision record"
+    },
+    {
+      "id": "NS-CORE-005",
+      "revision": 1,
+      "profile": "core",
+      "level": "MUST",
+      "requirement": "Do not sacrifice correctness, safety or accessibility for novelty.",
+      "verification": "applicable tests and review"
+    },
+    {
+      "id": "NS-SW-001",
+      "revision": 1,
+      "profile": "software",
+      "level": "MUST",
+      "requirement": "Verify changed behavior or report unverified status.",
+      "verification": "functional tests"
+    },
+    {
+      "id": "NS-SW-002",
+      "revision": 1,
+      "profile": "software",
+      "level": "SHOULD",
+      "requirement": "Justify new dependencies and abstractions.",
+      "verification": "diff review"
+    },
+    {
+      "id": "NS-WEB-001",
+      "revision": 1,
+      "profile": "web.frontend",
+      "level": "MUST",
+      "requirement": "Interactive controls perform advertised functions.",
+      "verification": "browser tests"
+    },
+    {
+      "id": "NS-WEB-002",
+      "revision": 1,
+      "profile": "web.frontend",
+      "level": "MUST",
+      "requirement": "Meet applicable accessibility requirements; identify target standard and evidence.",
+      "verification": "accessibility tests and manual review"
+    },
+    {
+      "id": "NS-WEB-003",
+      "revision": 1,
+      "profile": "web.frontend",
+      "level": "SHOULD",
+      "requirement": "Choose visual hierarchy and layout for task and brand, not generic templates.",
+      "verification": "contextual review"
+    },
+    {
+      "id": "NS-DASH-001",
+      "revision": 1,
+      "profile": "web.dashboard",
+      "level": "MUST",
+      "requirement": "Metrics have truthful definitions and data provenance; distinguish mock data.",
+      "verification": "data checks"
+    },
+    {
+      "id": "NS-BE-001",
+      "revision": 1,
+      "profile": "software.backend",
+      "level": "MUST",
+      "requirement": "Enforce authorization and validate untrusted input at trust boundaries.",
+      "verification": "security tests"
+    },
+    {
+      "id": "NS-MOB-001",
+      "revision": 1,
+      "profile": "software.mobile",
+      "level": "SHOULD",
+      "requirement": "Respect platform conventions and test relevant device sizes.",
+      "verification": "device tests"
+    },
+    {
+      "id": "NS-LIB-001",
+      "revision": 1,
+      "profile": "software.library",
+      "level": "MUST",
+      "requirement": "Document and test public API contracts.",
+      "verification": "contract tests"
+    },
+    {
+      "id": "NS-CLI-001",
+      "revision": 1,
+      "profile": "software.cli",
+      "level": "MUST",
+      "requirement": "Return meaningful exit status and actionable errors.",
+      "verification": "CLI tests"
+    },
+    {
+      "id": "NS-DATA-001",
+      "revision": 1,
+      "profile": "data.dataset",
+      "level": "MUST",
+      "requirement": "Record provenance and validate schema and integrity.",
+      "verification": "schema and lineage checks"
+    },
+    {
+      "id": "NS-ML-001",
+      "revision": 1,
+      "profile": "data.ml",
+      "level": "MUST",
+      "requirement": "Separate evaluation data from training and tuning; disclose leakage risks.",
+      "verification": "split audit"
+    },
+    {
+      "id": "NS-RES-001",
+      "revision": 1,
+      "profile": "data.research",
+      "level": "MUST",
+      "requirement": "Distinguish observed results, hypotheses and limitations.",
+      "verification": "source review"
+    },
+    {
+      "id": "NS-TXT-001",
+      "revision": 1,
+      "profile": "content.writing",
+      "level": "SHOULD",
+      "requirement": "Use audience-appropriate language and remove filler without erasing voice.",
+      "verification": "editorial review"
+    },
+    {
+      "id": "NS-DOC-001",
+      "revision": 1,
+      "profile": "content.document",
+      "level": "SHOULD",
+      "requirement": "Use readable hierarchy and verify rendered pages.",
+      "verification": "render review"
+    },
+    {
+      "id": "NS-VIS-001",
+      "revision": 1,
+      "profile": "design.visual",
+      "level": "SHOULD",
+      "requirement": "Explore distinct compositions when useful; preserve brief and legibility.",
+      "verification": "blind or contextual review"
+    },
+    {
+      "id": "NS-EDU-001",
+      "revision": 1,
+      "profile": "education",
+      "level": "MUST",
+      "requirement": "Verify answers and align explanations with learning objectives.",
+      "verification": "subject review"
+    }
+  ]
+}
