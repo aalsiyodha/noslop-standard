@@ -1,0 +1,3 @@
+# Pilot 001 — bookstore HTML
+One human evaluator; ordinary A versus condensed NoSlop B. Scores A/B: visual appeal 3/3, professionalism 3/3, originality 3/3, bookstore identity 3/3, navigation 3/3, typography 2/4, mobile 3/3, functional usability 2/2. Totals 22/40 and 24/40. Preference neither. Comment: Both looked ai genrated website b was good reads copy.
+Interpretation: limited typography signal, no demonstrated improvement in other dimensions. Same-session authoring, shared JS, condensed treatment, no browser verification. Not a causal test. Full engine and full skill not tested. Do not claim success.
