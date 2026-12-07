@@ -1,0 +1,17 @@
+{
+  "axes": {
+    "composition": [
+      "editorial",
+      "grid",
+      "asymmetric"
+    ],
+    "hierarchy": [
+      "headline",
+      "image",
+      "information"
+    ]
+  },
+  "budget": 3,
+  "seed": 42,
+  "strategy": "independent"
+}
