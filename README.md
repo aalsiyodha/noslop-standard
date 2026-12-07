@@ -25,3 +25,8 @@ See [Research landscape and proposed improvements](research/LANDSCAPE.md) for te
 
 ## Reference engine
 See [ENGINE.md](ENGINE.md). Try `python noslop.py plan examples/plan.json` and `python -m unittest discover -s tests -v`. Model generation and independent evidence collection remain caller responsibilities.
+
+## Full skills and evaluation
+- [Web skill](skills/web/SKILL.md): reference grounding, independent concepts, art direction, rendered verification and repair.
+- [Pilot 001 results](research/PILOT-001.md): limited typography improvement, neither artifact preferred.
+- [Pilot 002 protocol](research/PILOT-002.md): full instructions and isolated generation, not yet run.
