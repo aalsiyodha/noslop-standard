@@ -34,11 +34,13 @@ def resolve(profiles, registry=None, catalog=None):
 
 def route(task, extra_profiles=()):
     config = load(ROOT / "profiles/routes.json")
-    if task not in config["routes"]:
-        raise ValueError("Unknown task route: " + task)
+    if not isinstance(task, str) or not task.strip():
+        raise ValueError("Task must be a nonempty string")
+    requested = task
+    task = task if task in config["routes"] else config["fallback"]
     selected = config["routes"][task]
     profiles = list(dict.fromkeys([*selected["profiles"], *extra_profiles]))
-    return {"route": task, "revision": config["revision"], "profiles": profiles,
+    return {"route": task, "requested_task": requested, "fallback": task != requested, "revision": config["revision"], "profiles": profiles,
             "read": [*config["shared"], *selected["skills"]],
             "rules": resolve(profiles)}
 

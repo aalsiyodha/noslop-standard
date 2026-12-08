@@ -1,5 +1,5 @@
 {
-  "revision": "0.3.0",
+  "revision": "0.3.1",
   "entry": "ADOPT.md",
   "shared": [
     "SPECIFICATION.md"
@@ -98,6 +98,13 @@
         "education"
       ],
       "skills": []
+    },
+    "custom": {
+      "profiles": [],
+      "skills": [
+        "skills/custom/SKILL.md"
+      ]
     }
-  }
+  },
+  "fallback": "custom"
 }

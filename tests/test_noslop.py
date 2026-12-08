@@ -31,8 +31,23 @@ class EngineTests(unittest.TestCase):
             self.assertTrue(r["rules"])
             for p in r["read"]:
                 self.assertTrue((ROOT / p).is_file())
+        self.assertEqual(route("unknown")["route"], "custom")
+    def test_custom_fallback(self):
+        r = route("podcast production")
+        self.assertTrue(r["fallback"])
+        self.assertEqual(r["requested_task"], "podcast production")
+        self.assertIn("skills/custom/SKILL.md", r["read"])
+        self.assertTrue(all(x["profile"] == "core" for x in r["rules"]))
+        mixed = route("presentation", ["design.visual", "content.writing"])
+        ids = {x["id"] for x in mixed["rules"]}
+        self.assertIn("NS-VIS-001", ids)
+        self.assertIn("NS-TXT-001", ids)
+        self.assertNotIn("NS-WEB-001", ids)
+        self.assertFalse(route("custom")["fallback"])
         with self.assertRaises(ValueError):
-            route("unknown")
+            route("unknown", ["nonexistent.profile"])
+        with self.assertRaises(ValueError):
+            route("")
     def test_cycle(self):
         with self.assertRaises(ValueError):
             resolve(["core"],{"core":{"extends":["core"]}},[])

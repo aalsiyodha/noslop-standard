@@ -3,3 +3,5 @@ Python 3.10+, standard library only. Run python noslop.py ACTION input.json. Act
 
 
 Scoped adoption: `python noslop.py route examples/web-route.json` returns selected profiles, required reading and resolved rule objects. The agent still performs the actual audit, generation and validation. Manual routing via ADOPT.md is equivalent.
+
+Unrecognized nonempty task names return the custom route with core rules; callers may pass extra_profiles containing valid registered profiles. Unknown profile IDs remain errors. Semantic task classification and task-specific criteria are agent responsibilities, not automatic engine capabilities.

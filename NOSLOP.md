@@ -1,5 +1,5 @@
 ---
-spec: "0.3.0"
+spec: "0.3.1"
 profiles: [software, data.research, content.writing]
 exploration: 3
 strategy: independent
@@ -17,3 +17,5 @@ Read SPECIFICATION.md and applicable rules for conformance; ENGINE.md for option
 
 ## Full domain skills
 For new or substantially redesigned websites, read and apply the entire [web skill](skills/web/SKILL.md), alongside the specification and resolved web.frontend, design.visual and content.writing rules. Do not substitute a condensed prompt. Record which steps actually ran and disclose missing capabilities. For other domains use applicable profiles; do not apply web-specific guidance indiscriminately.
+
+For unlisted tasks use the [custom fallback skill](skills/custom/SKILL.md), core and only relevant additional profiles.

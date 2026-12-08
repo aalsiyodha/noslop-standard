@@ -6,7 +6,7 @@ Standardize quality, not appearance. NoSlop combines universal requirements, com
 ## Apply to any project
 Tell your agent: **Redesign this website using https://github.com/aalsiyodha/noslop-standard. Preserve functionality.**
 
-The agent starts at [ADOPT.md](ADOPT.md), chooses the relevant route, and reads only its skill and applicable rules. No installation required for a capable agent. For web-specific work, [open the full web skill](skills/web/SKILL.md).
+The agent starts at [ADOPT.md](ADOPT.md), chooses the relevant route, and reads only its skill and applicable rules. Unlisted tasks use the [custom fallback](skills/custom/SKILL.md), not an arbitrary preset. No installation required for a capable agent. For web-specific work, [open the full web skill](skills/web/SKILL.md).
 
 ## Start here
 - [Specification](SPECIFICATION.md)
@@ -35,3 +35,6 @@ See [ENGINE.md](ENGINE.md). Try `python noslop.py plan examples/plan.json` and `
 - [Web skill](skills/web/SKILL.md): reference grounding, independent concepts, art direction, rendered verification and repair.
 - [Pilot 001 results](research/PILOT-001.md): limited typography improvement, neither artifact preferred.
 - [Pilot 002 protocol](research/PILOT-002.md): full instructions and isolated generation, not yet run.
+
+## Research-to-rule traceability
+See [research/TRACEABILITY.md](research/TRACEABILITY.md) for how research motivates particular rules and where rules instead represent engineering practice or project policy. This is research-informed, not independently validated certification.
