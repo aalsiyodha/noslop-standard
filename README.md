@@ -3,6 +3,11 @@ An open, research-driven quality specification for AI-assisted creation.
 
 Standardize quality, not appearance. NoSlop combines universal requirements, composable domain profiles, controlled exploration and evidence-based verification. It complements AGENTS.md and existing design, accessibility and engineering standards.
 
+## Apply to any project
+Tell your agent: **Redesign this website using https://github.com/aalsiyodha/noslop-standard. Preserve functionality.**
+
+The agent starts at [ADOPT.md](ADOPT.md), chooses the relevant route, and reads only its skill and applicable rules. No installation required for a capable agent. For web-specific work, [open the full web skill](skills/web/SKILL.md).
+
 ## Start here
 - [Specification](SPECIFICATION.md)
 - [Project manifest example](NOSLOP.md)
@@ -13,7 +18,7 @@ Standardize quality, not appearance. NoSlop combines universal requirements, com
 - [Revision history](CHANGELOG.md)
 
 ## Adoption
-Select profiles relevant to your project in NOSLOP.md and instruct agents through AGENTS.md to consult the specification and applicable rules. Explore contrasting feasible approaches for meaningful choices; select by task fit and evidence. Never randomize correctness or safety requirements.
+For one-off tasks use ADOPT.md. For recurring use, select profiles in the target project's NOSLOP.md and reference the standard from its AGENTS.md. Explore contrasting feasible approaches for meaningful choices; select by task fit and evidence. Never randomize correctness or safety requirements.
 
 ## Status
 Experimental specification. A dependency-free Python reference engine resolves profiles, plans exploration and gates supplied evidence. No certification or cross-model benchmark results yet. Research citations require independent revalidation. Contributions should distinguish evidence from hypotheses and avoid universal aesthetic prescriptions.

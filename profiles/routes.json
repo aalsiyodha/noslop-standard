@@ -1,0 +1,103 @@
+{
+  "revision": "0.3.0",
+  "entry": "ADOPT.md",
+  "shared": [
+    "SPECIFICATION.md"
+  ],
+  "routes": {
+    "web.design": {
+      "profiles": [
+        "web.frontend",
+        "design.visual",
+        "content.writing"
+      ],
+      "skills": [
+        "skills/web/SKILL.md"
+      ]
+    },
+    "web.dashboard": {
+      "profiles": [
+        "web.dashboard",
+        "design.visual",
+        "content.writing"
+      ],
+      "skills": [
+        "skills/web/SKILL.md"
+      ]
+    },
+    "web.fix": {
+      "profiles": [
+        "web.frontend"
+      ],
+      "skills": []
+    },
+    "backend": {
+      "profiles": [
+        "software.backend"
+      ],
+      "skills": []
+    },
+    "mobile": {
+      "profiles": [
+        "software.mobile",
+        "design.visual"
+      ],
+      "skills": []
+    },
+    "library": {
+      "profiles": [
+        "software.library"
+      ],
+      "skills": []
+    },
+    "cli": {
+      "profiles": [
+        "software.cli"
+      ],
+      "skills": []
+    },
+    "dataset": {
+      "profiles": [
+        "data.dataset"
+      ],
+      "skills": []
+    },
+    "ml": {
+      "profiles": [
+        "data.ml"
+      ],
+      "skills": []
+    },
+    "research": {
+      "profiles": [
+        "data.research"
+      ],
+      "skills": []
+    },
+    "writing": {
+      "profiles": [
+        "content.writing"
+      ],
+      "skills": []
+    },
+    "document": {
+      "profiles": [
+        "content.document",
+        "design.visual"
+      ],
+      "skills": []
+    },
+    "visual": {
+      "profiles": [
+        "design.visual"
+      ],
+      "skills": []
+    },
+    "education": {
+      "profiles": [
+        "education"
+      ],
+      "skills": []
+    }
+  }
+}

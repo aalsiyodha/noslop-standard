@@ -32,6 +32,16 @@ def resolve(profiles, registry=None, catalog=None):
         raise ValueError("Duplicate rule IDs")
     return [r for r in catalog if r["profile"] in done]
 
+def route(task, extra_profiles=()):
+    config = load(ROOT / "profiles/routes.json")
+    if task not in config["routes"]:
+        raise ValueError("Unknown task route: " + task)
+    selected = config["routes"][task]
+    profiles = list(dict.fromkeys([*selected["profiles"], *extra_profiles]))
+    return {"route": task, "revision": config["revision"], "profiles": profiles,
+            "read": [*config["shared"], *selected["skills"]],
+            "rules": resolve(profiles)}
+
 def gate(rules, findings):
     results = []
     for rule in rules:
@@ -114,11 +124,13 @@ def select(candidates, rules, strategy="independent", seed=None, tolerance=0.0, 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("action", choices=["resolve","plan","gate","select"])
+    p.add_argument("action", choices=["route","resolve","plan","gate","select"])
     p.add_argument("input", help="JSON input file")
     args = p.parse_args()
     d = load(args.input)
-    if args.action == "resolve":
+    if args.action == "route":
+        out = route(**d)
+    elif args.action == "resolve":
         out = resolve(d["profiles"])
     elif args.action == "plan":
         out = plan(**d)

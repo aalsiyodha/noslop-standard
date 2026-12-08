@@ -1,10 +1,11 @@
 ---
-spec: "0.2.0"
+spec: "0.3.0"
 profiles: [software, data.research, content.writing]
 exploration: 3
 strategy: independent
 ---
 # NoSlop
+This manifest configures the standard's own repository. External projects start at [ADOPT.md](ADOPT.md) and select only the task-relevant route.
 Standardize quality, not creativity.
 1. Ground work in purpose, audience, constraints, existing identity and local context. Ask only consequential unresolved questions.
 2. Load core and applicable profiles; respect mandatory correctness, safety, accessibility and factual integrity. Never fabricate evidence or functionality.

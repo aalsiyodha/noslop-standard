@@ -1,5 +1,5 @@
 import unittest
-from noslop import resolve, gate, plan, select
+from noslop import resolve, gate, plan, select, route
 
 class EngineTests(unittest.TestCase):
     def setUp(self):
@@ -11,6 +11,28 @@ class EngineTests(unittest.TestCase):
         ids = [r["id"] for r in resolve(["web.dashboard","software"])]
         self.assertIn("NS-WEB-001",ids)
         self.assertEqual(len(ids),len(set(ids)))
+    def test_web_route(self):
+        r = route("web.design")
+        ids = {x["id"] for x in r["rules"]}
+        self.assertIn("skills/web/SKILL.md", r["read"])
+        self.assertIn("NS-WEB-001", ids)
+        self.assertIn("NS-VIS-001", ids)
+        self.assertNotIn("NS-EDU-001", ids)
+        self.assertNotIn("NS-BE-001", ids)
+        self.assertNotIn("NS-DATA-001", ids)
+        self.assertNotIn("NS-DASH-001", ids)
+    def test_dashboard_and_small_fix(self):
+        self.assertIn("NS-DASH-001", {x["id"] for x in route("web.dashboard")["rules"]})
+        self.assertNotIn("skills/web/SKILL.md", route("web.fix")["read"])
+    def test_all_routes(self):
+        from noslop import load, ROOT
+        for task in load(ROOT / "profiles/routes.json")["routes"]:
+            r = route(task)
+            self.assertTrue(r["rules"])
+            for p in r["read"]:
+                self.assertTrue((ROOT / p).is_file())
+        with self.assertRaises(ValueError):
+            route("unknown")
     def test_cycle(self):
         with self.assertRaises(ValueError):
             resolve(["core"],{"core":{"extends":["core"]}},[])

@@ -1,5 +1,5 @@
 {
-  "revision": "0.2.0",
+  "revision": "0.3.0",
   "rules": [
     {
       "id": "NS-CORE-001",
@@ -208,6 +208,22 @@
       "level": "SHOULD",
       "requirement": "Respect relevant cultural context and avoid reductive representation.",
       "verification": "contextual review"
+    },
+    {
+      "id": "NS-WEB-004",
+      "revision": 1,
+      "profile": "web.frontend",
+      "level": "MUST",
+      "requirement": "Preserve authorized existing user journeys and behavior during interface redesign, or explicitly document agreed changes and regressions.",
+      "verification": "baseline and post-change functional tests"
+    },
+    {
+      "id": "NS-WEB-005",
+      "revision": 1,
+      "profile": "web.frontend",
+      "level": "SHOULD",
+      "requirement": "Remove contextually unjustified generic visual and copy defaults; preserve useful conventional patterns and product identity.",
+      "verification": "rendered comparison and contextual review"
     }
   ]
 }
